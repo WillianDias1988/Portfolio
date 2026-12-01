@@ -1,151 +1,40 @@
-# Portfolio
+# Portfólio – Willian Dias
 
-Portfólio profissional para apresentar minha experiência, projetos e capacidade de entrega em engenharia de software.
+Site pessoal de **Willian Dias**, Desenvolvedor Backend Sênior .NET: experiência, competências, projetos e currículo em PDF.
 
-## Visão geral
+**Acesse:** https://williandias1988.github.io/Portfolio/
 
-Este repositório foi estruturado para servir como base do meu portfólio técnico. O objetivo é comunicar com clareza:
+## Sobre mim
 
-- quem eu sou como engenheiro de software;
-- quais tipos de problemas eu resolvo;
-- quais tecnologias utilizo com mais profundidade;
-- quais decisões técnicas valorizo em produtos reais.
+Desenvolvedor Backend Sênior .NET com 8 anos em TI, mais de 5 deles construindo sistemas críticos em C#, ASP.NET Core e SQL Server no setor financeiro (Bradesco Financiamentos) e em contact center de grande porte (AeC).
 
-## Objetivos do projeto
+- Criei robôs RPA em C# que reduziram em 30% o tempo de tarefas críticas.
+- Elevei a cobertura de testes unitários para mais de 80%.
+- Uso no dia a dia APIs REST, Entity Framework, Docker, Git e CI/CD no Azure DevOps.
 
-- Consolidar uma vitrine profissional com foco técnico;
-- Demonstrar capacidade de organização, documentação e evolução incremental;
-- Servir como base para publicação de uma aplicação web de portfólio;
-- Expor decisões de arquitetura, qualidade e experiência do desenvolvedor.
+## Como o site é feito
 
-## O que este projeto demonstra
+- HTML, CSS e JavaScript puros, sem framework e sem build.
+- Publicado pelo GitHub Pages a partir da branch `main`.
+- Validado no GitHub Actions ([ci.yml](./.github/workflows/ci.yml)): checa metatags, links locais e tamanho dos arquivos.
 
-Este repositório foi organizado para evidenciar competências que normalmente são esperadas de um perfil sênior:
+| Arquivo | Conteúdo |
+| --- | --- |
+| `index.html` | Página única: início, experiência, competências, projetos, formação e contato |
+| `style.css` | Estilos e layout responsivo |
+| `app.js` | Menu do celular e ano do rodapé |
+| `CV/Willian_Dias.pdf` | Currículo para download |
 
-- estruturação de projeto com preocupação de manutenção;
-- documentação clara para onboarding e colaboração;
-- preparação para CI;
-- padronização mínima de ambiente;
-- visão de produto e roadmap técnico.
+## Rodar localmente
 
-## Stack prevista
+Abra o `index.html` no navegador, ou sirva a pasta:
 
-A stack final pode evoluir conforme a implementação, mas a base pensada para este portfólio considera:
-
-- Front-end: React ou Next.js com TypeScript;
-- Estilização: Tailwind CSS ou CSS Modules;
-- Qualidade: ESLint, Prettier e testes automatizados;
-- CI/CD: GitHub Actions;
-- Deploy: Vercel, Netlify ou infraestrutura equivalente.
-
-## Estrutura inicial
-
-```text
-.
-├── .github/
-│   └── workflows/
-│       └── ci.yml
-├── docs/
-│   ├── architecture.md
-│   └── roadmap.md
-├── public/
-│   └── .gitkeep
-├── src/
-│   ├── assets/
-│   │   └── .gitkeep
-│   ├── components/
-│   │   └── .gitkeep
-│   ├── features/
-│   │   └── .gitkeep
-│   ├── pages/
-│   │   └── .gitkeep
-│   ├── styles/
-│   │   └── .gitkeep
-│   └── utils/
-│       └── .gitkeep
-├── .env.example
-├── .gitignore
-└── README.md
+```bash
+python3 -m http.server 8000
 ```
 
-## Como evoluir este repositório
+## Contato
 
-### Etapa 1 — Base institucional
-
-- adicionar identidade visual;
-- publicar apresentação profissional;
-- incluir links de contato e redes relevantes;
-- definir stack final.
-
-### Etapa 2 — Aplicação funcional
-
-- implementar home do portfólio;
-- criar seções de projetos, experiência, habilidades e contato;
-- tornar o layout responsivo;
-- adicionar acessibilidade básica.
-
-### Etapa 3 — Qualidade de engenharia
-
-- configurar lint e formatter;
-- incluir testes unitários;
-- adicionar pipeline de validação automática;
-- medir performance e ajustar Core Web Vitals.
-
-### Etapa 4 — Diferenciais de portfólio
-
-- documentar decisões técnicas;
-- publicar estudos de caso dos projetos;
-- incluir screenshots, GIFs e demo pública;
-- registrar roadmap e melhorias.
-
-## Boas práticas esperadas
-
-Para que este projeto represente adequadamente um portfólio sênior, a evolução deve priorizar:
-
-- clareza arquitetural;
-- legibilidade do código;
-- componentização;
-- acessibilidade;
-- responsividade;
-- previsibilidade de build e deploy;
-- documentação objetiva.
-
-## Setup de ambiente
-
-Ainda não há uma aplicação final implementada. Quando a stack definitiva for adicionada, esta seção deve conter:
-
-1. requisitos;
-2. instalação de dependências;
-3. execução local;
-4. execução de testes;
-5. build para produção.
-
-## Variáveis de ambiente
-
-Use o arquivo `.env.example` como referência para as configurações locais.
-
-## Documentação complementar
-
-- [Arquitetura inicial](./docs/architecture.md)
-- [Roadmap do projeto](./docs/roadmap.md)
-
-## Governança do repositório
-
-- CI: [./.github/workflows/ci.yml](./.github/workflows/ci.yml)
-- Segurança: [./.github/SECURITY.md](./.github/SECURITY.md)
-- Pull requests: [./.github/pull_request_template.md](./.github/pull_request_template.md)
-
-## Próximos passos recomendados
-
-1. Definir a stack final do front-end;
-2. Criar a aplicação base;
-3. Publicar a primeira versão em ambiente público;
-4. Adicionar casos reais de projeto;
-5. Incluir testes e métricas de qualidade.
-
-## Autor
-
-**Willian Dias**  
-Engenheiro de Software
-
-> Este repositório está em evolução contínua e foi organizado para refletir critérios de qualidade, clareza e maturidade técnica.
+- E-mail: williandias01@gmail.com
+- LinkedIn: https://www.linkedin.com/in/williandias01/
+- Cartão: https://williandias1988.github.io/cartao_WillianDias/
